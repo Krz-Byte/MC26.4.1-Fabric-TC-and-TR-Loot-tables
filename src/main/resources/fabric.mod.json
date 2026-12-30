@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "tctrloottables",
+	"version": "${version}",
+	"name": "TC and TR Loot Tables",
+	"description": "Allows editing and customisation of loot tables for suspicious gravel, suspicious sand, vaults and ominous vaults.",
+	"authors": [
+		"Krz-Byte"
+	],
+	"contact": {
+		"homepage": "https://github.com/Krz-Byte/MC26.4.1-Fabric-TC-and-TR-Loot-tables",
+		"sources": "https://github.com/Krz-Byte/MC26.4.1-Fabric-TC-and-TR-Loot-tables"
+	},
+	"license": "MIT",
+	"icon": "assets/tctrloottables/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.krzbyte.tctrloottables.TctrLootTablesMod"
+		],
+		"client": [
+			"com.krzbyte.tctrloottables.client.TctrLootTablesModClient"
+		]
+	},
+	"mixins": [
+		"tctrloottables.mixins.json",
+		{
+			"config": "tctrloottables.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

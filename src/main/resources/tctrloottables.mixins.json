@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.krzbyte.tctrloottables.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"TctrLootTablesMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
