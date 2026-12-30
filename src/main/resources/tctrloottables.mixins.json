@@ -3,6 +3,7 @@
 	"package": "com.krzbyte.tctrloottables.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
+		"ReloadableServerRegistriesHolderMixin",
 		"TctrLootTablesMixin"
 	],
 	"injectors": {
