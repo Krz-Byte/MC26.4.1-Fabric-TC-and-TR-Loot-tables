@@ -7,7 +7,18 @@ A Fabric mod for Minecraft Java Edition 26.4.1 that allows editing and customisa
 - Vaults
 - Ominous vaults
 
-The goal is to make loot table editing as easy as possible, including support for the different loot table variants used by suspicious sand and suspicious gravel depending on where they were generated.
+The mod exposes all relevant loot-table variants, including the different archaeology loot tables used by suspicious sand and suspicious gravel depending on the structure where they generated, and the nested trial-chamber reward loot tables used by vaults and ominous vaults.
+
+## Usage
+
+1. Start a single-player world (the editor currently requires the integrated server).
+2. Press **F8** to open the **Loot Table Editor**.
+3. Use the top button to cycle through the available loot tables.
+4. Edit the JSON in the text box.
+5. Press **Save** to apply the changes and write them to the config folder.
+6. Press **Reload** to reload saved overrides from disk.
+
+Overrides are stored in the Fabric config directory under `tctrloottables/loot_tables/`.
 
 ## Setup
 
